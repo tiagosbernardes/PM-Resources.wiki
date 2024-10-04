@@ -8,5 +8,5 @@ A slowly-expanding collection of resources, templates, and guidelines for produc
 
 ## Templates
 - [PM-README]()
-- [Product Requirements Document]()
+- [Product Requirements Document](https://github.com/tiagosbernardes/PM-Resources/wiki/Product-Requirements-Document)
 - [User flow]()
