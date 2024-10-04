@@ -3,10 +3,10 @@ A slowly-expanding collection of resources, templates, and guidelines for produc
 
 ## Processes
 - [Roadmapping](https://github.com/tiagosbernardes/PM-Resources/wiki/Roadmapping)
-- Decision-making
-- Prioritization
+- [Decision-making]()
+- [Prioritization]()
 
 ## Templates
-- PM-README
-- Product Requirements Document
-- User flow
+- [PM-README]()
+- [Product Requirements Document]()
+- [User flow]()
